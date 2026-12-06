@@ -1,0 +1,5 @@
+sector,mean,median,std,min,max
+Agricultural,33.0,32.82,2.55,26.49,40.69
+Commercial,26.42,26.52,3.46,18.11,36.2
+Industrial,62.05,62.58,5.88,46.76,78.65
+Residential,47.1,45.6,5.99,35.37,71.0
